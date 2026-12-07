@@ -9,14 +9,26 @@ console.log(add5(10));
 
 // ================================================
 
+// var fns = [];
+
+// for (var i = 1; i <= 3; i++) {
+//   (function (j) {
+//     fns.push(function () {
+//       return j * 10;
+//     });
+//   })(i);
+// }
+
+// console.log(fns[0]());
+// console.log(fns[1]());
+// console.log(fns[2]());
+
 var fns = [];
 
 for (var i = 1; i <= 3; i++) {
-  (function (j) {
-    fns.push(function () {
-      return j * 10;
-    });
-  })(i);
+  fns.push(function () {
+    return i * 10;
+  });
 }
 
 console.log(fns[0]());
@@ -38,4 +50,4 @@ function countWords(s) {
   return counts;
 }
 
-console.log(countWords("a ms a ms l mm mm l o p a a"));
+console.log(countWords("constructor constructor"));
