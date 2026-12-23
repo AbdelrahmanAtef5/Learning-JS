@@ -12,9 +12,9 @@ console.log(add5(10));
 // var fns = [];
 
 // for (var i = 1; i <= 3; i++) {
-//   (function (j) {
+//   (function (i) {
 //     fns.push(function () {
-//       return j * 10;
+//       return i * 10;
 //     });
 //   })(i);
 // }
